@@ -4,6 +4,8 @@ I love my major, but I'm always debating on what minors I want to take so my cou
 
 I've now incorporated ALL of UGA's computing and computing-adjacent programs into the web app to be inclusive for all students. This project was created to save me time, because I'm tired of using Degreeworks, but I hope it can help a few others too!
 
+P.S. public/ssets/aistudio houses my prototype files, whereas the others are the full stack app files.
+
 ---
 
 **Roadmap**
@@ -14,4 +16,4 @@ I've now incorporated ALL of UGA's computing and computing-adjacent programs int
 - [x] Expand to all of UGA's computing/computing-adjacent adjacent majors + minors
 - [x] Support custom multi-select Minor/Major combinations and allow "double-dipping"
 - [x] Add log-in persistence to save course selection
-- [ ] Integrate cumulative GPA tracking and GPA analytic
+- [ ] Integrate cumulative GPA tracking and GPA analytics
