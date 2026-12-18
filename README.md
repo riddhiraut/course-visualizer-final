@@ -1,6 +1,6 @@
 # **Course Planner and Progress Visualizer for UGA's Computing Programs (Live 🎉)**
 
-I love my major, but I'm always debating on what minors I want to take so my course plan keeps changing. However, UGA's course planning website (DEGREEWORKS) is pretty janky and I can never tell  how much progress I've made, so I'm always irritated every time I have to use it.
+I love my major, but I'm always debating on what minors I want to take so my course plan keeps changing. However, UGA's course planning website (DEGREEWORKS) is pretty janky, doesn't have a way to save my plan so I have to start over each time, and I can never tell  how much progress I've made (aka, I'm always irritated every time I have to use it).
 
 I've now incorporated ALL of UGA's computing and computing-adjacent programs into the web app to be inclusive for all students in tech. This project was created to save me time, because I'm tired of using Degreeworks, but I hope it can help a few others too!
 
